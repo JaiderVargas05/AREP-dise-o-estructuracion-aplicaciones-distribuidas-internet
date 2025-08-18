@@ -35,7 +35,7 @@ git clone https://github.com/JaiderVargas05/AREPT1-WebServer.git
 **Clones the repository** from GitHub into your local machine.
 
 ```bash
-cd httpserver
+cd AREPT1-WebServer/httpserver
 ```
 **Moves into the project folder** that was just cloned.
 
