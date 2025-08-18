@@ -124,7 +124,7 @@ public class HttpServer {
         String response = null ;
         try {
             Long userId = Long.parseLong(requestUri.getQuery().split("=")[1]);
-            userService.getUser(userId);
+            userService.deleteUser(userId);
             response = getApiResponse("200");
         }
         catch(UserNotFoundException e){
