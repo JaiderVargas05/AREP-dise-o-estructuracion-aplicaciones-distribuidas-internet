@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="HttpServerTest" time="0.312" tests="11" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\User\OneDrive - ESCUELA COLOMBIANA DE INGENIERIA JULIO GARAVITO\Desktop\AREP\AREP-dise-o-estructuracion-aplicaciones-distribuidas-internet\httpserver\target\test-classes;C:\Users\User\OneDrive - ESCUELA COLOMBIANA DE INGENIERIA JULIO GARAVITO\Desktop\AREP\AREP-dise-o-estructuracion-aplicaciones-distribuidas-internet\httpserver\target\classes;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.3\jackson-databind-2.18.3.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.3\jackson-annotations-2.18.3.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.3\jackson-core-2.18.3.jar;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\User\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\User\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Bogota"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Users\User\AppData\Local\Temp\surefire8973515043607389187\surefirebooter-20250818105338758_3.jar C:\Users\User\AppData\Local\Temp\surefire8973515043607389187 2025-08-18T10-53-38_644-jvmRun1 surefire-20250818105338758_1tmp surefire_0-20250818105338758_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="HttpServerTest"/>
+    <property name="surefire.test.class.path" value="C:\Users\User\OneDrive - ESCUELA COLOMBIANA DE INGENIERIA JULIO GARAVITO\Desktop\AREP\AREP-dise-o-estructuracion-aplicaciones-distribuidas-internet\httpserver\target\test-classes;C:\Users\User\OneDrive - ESCUELA COLOMBIANA DE INGENIERIA JULIO GARAVITO\Desktop\AREP\AREP-dise-o-estructuracion-aplicaciones-distribuidas-internet\httpserver\target\classes;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.3\jackson-databind-2.18.3.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.3\jackson-annotations-2.18.3.jar;C:\Users\User\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.3\jackson-core-2.18.3.jar;C:\Users\User\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\User\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\User\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\User\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\User"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-01-21"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\User\OneDrive - ESCUELA COLOMBIANA DE INGENIERIA JULIO GARAVITO\Desktop\AREP\AREP-dise-o-estructuracion-aplicaciones-distribuidas-internet\httpserver"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\User\AppData\Local\Temp\surefire8973515043607389187\surefirebooter-20250818105338758_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.6+8-LTS-188"/>
+    <property name="user.name" value="User"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="maven.ext.class.path" value="C:\Program Files\NetBeans-25\netbeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\User\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\User\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.6"/>
+    <property name="user.dir" value="C:\Users\User\OneDrive - ESCUELA COLOMBIANA DE INGENIERIA JULIO GARAVITO\Desktop\AREP\AREP-dise-o-estructuracion-aplicaciones-distribuidas-internet\httpserver"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files (x86)\dotnet\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\130\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\140\Tools\Binn\;C:\Program Files\Microsoft SQL Server\140\Tools\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files\Git\cmd;C:\Program Files\PuTTY\;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\nodejs\;C:\Users\User\AppData\Local\Microsoft\WindowsApps;;C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2024.2.4\bin;;C:\Users\User\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\User\AppData\Roaming\npm;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.6+8-LTS-188"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="getUserNotFound" classname="HttpServerTest" time="0.018">
+    <system-out><![CDATA[Listo para recibir ...
+Received: GET / HTTP/1.1
+Path: /
+Received: User-Agent: Java/21.0.6
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+Received: GET /api/users?id=999999 HTTP/1.1
+Path: /api/users
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 404
+]]></system-out>
+  </testcase>
+  <testcase name="serverJSOK" classname="HttpServerTest" time="0.008">
+    <system-out><![CDATA[Received: GET /app.js HTTP/1.1
+Path: /app.js
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+Received: GET /app.js HTTP/1.1
+Path: /app.js
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+function loadPostMsg(name, age) {    let url = "/api/users?name=" + name.value + "&age=" + age.value;    fetch(url, { method: 'POST' })        .then(response => {            if (!response.ok) {                throw new Error("Creation failed (status " + response.status + ")");            }            return response.json();        })        .then(user => renderUserCreated(user))        .catch(err => alert("Error: " + err.message));}function loadDeleteMsg(id) {    let url = "/api/users?id=" + id.value;    fetch(url, { method: 'DELETE' })        .then(response => {            if (!response.ok) {                throw new Error("Delete failed (status " + response.status + ")");            }            renderUserDeleted(id.value)        })        .catch(err => alert("Error: " + err.message));}function renderUserCreated(user) {  const el = document.getElementById("postrespmsg");  el.innerHTML = `    <div class="card shadow-sm mt-3">      <div class="card-body">        <h5 class="card-title text-success">User Created Successfully!</h5>        <ul class="list-group list-group-flush">          <li class="list-group-item"><strong>User Id: </strong> ${user.id}</li>        </ul>      </div>    </div>  `;}function renderUserDeleted(id) {  const el = document.getElementById("deleterespmsg");  el.innerHTML = `    <div class="card shadow-sm mt-3">      <div class="card-body">        <h5 class="card-title text-success">User Deleted Successfully!</h5>        <ul class="list-group list-group-flush">          <li class="list-group-item"><strong>User Id: </strong> ${id}</li>        </ul>      </div>    </div>  `;}function loadGetMsg(userId) {    let url = "/api/users?id=" + userId.value;    fetch(url, { method: 'GET' })        .then(r => {      if (!r.ok) throw new Error(`Request failed (${r.status})`);      return r.json();    })    .then(user => renderUserCard(user))    .catch(err => alert("Error: " + err.message));}function renderUserCard(user) {  const el = document.getElementById("getrespmsg");  el.innerHTML = `    <div class="card shadow-sm">      <div class="card-body">        <h5 class="card-title mb-3">User Id: ${user.id}</h5>        <ul class="list-group list-group-flush">          <li class="list-group-item"><strong>Name:</strong> <span id="u-name"></span></li>          <li class="list-group-item"><strong>Age:</strong> <span id="u-age"></span></li>        </ul>      </div>    </div>`;  document.getElementById("u-name").textContent = user.name;  document.getElementById("u-age").textContent  = user.age;}
+GET DONE
+]]></system-out>
+  </testcase>
+  <testcase name="serverCSSOK" classname="HttpServerTest" time="0.006">
+    <system-out><![CDATA[Received: GET /styles.css HTTP/1.1
+Path: /styles.css
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+Received: GET /styles.css HTTP/1.1
+Path: /styles.css
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+body {    font-family: Arial, sans-serif;    background-color: #f8f9fa;    margin: 20px;}h1 {    color: #2c3e50;    border-bottom: 2px solid #3498db;    padding-bottom: 5px;}form {    margin-bottom: 20px;    padding: 15px;    border: 1px solid #ccc;    background: white;    border-radius: 8px;    width: 300px;}input[type="text"] {    width: 90%;    padding: 8px;    margin-top: 5px;    margin-bottom: 10px;    border: 1px solid #aaa;    border-radius: 4px;}input[type="button"] {    padding: 8px 15px;    background-color: #3498db;    color: white;    border: none;    border-radius: 4px;    cursor: pointer;}input[type="button"]:hover {    background-color: #2980b9;}#postrespmsg, #getrespmsg {    margin-top: 10px;    padding: 10px;    background: #ecf0f1;    border-radius: 4px;}
+GET DONE
+]]></system-out>
+  </testcase>
+  <testcase name="serverJPGOK" classname="HttpServerTest" time="0.011">
+    <system-out><![CDATA[Received: GET /james.jpg HTTP/1.1
+Path: /james.jpg
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+GET Response Code :: 200
+Listo para recibir ...
+Received: GET /james.jpg HTTP/1.1
+Path: /james.jpg
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+����&amp#0;&amp#16;JFIF&amp#0;&amp#1;&amp#1;&amp#0;&amp#0;&amp#1;&amp#0;&amp#1;&amp#0;&amp#0;��&amp#0;�&amp#0;	&amp#6;&amp#7;&amp#18;&amp#16;&amp#18;&amp#18;&amp#16;&amp#16;&amp#16;&amp#21;&amp#16;&amp#16;&amp#21;&amp#21;&amp#15;&amp#15;&amp#16;&amp#15;&amp#15;&amp#21;&amp#16;&amp#15;&amp#16;&amp#15;&amp#16;&amp#21;&amp#21;&amp#22;&amp#22;&amp#21;&amp#21;&amp#21;&amp#21;&amp#24;&amp#29;( &amp#24;&amp#26;'&amp#27;&amp#21;&amp#21;!1!&)+...&amp#23;&amp#31;383,7(-.+&amp#1;&amp#14;&amp#14;&amp#26;&amp#16;&amp#16;&amp#26;-&amp#29;&amp#29;&amp#29;----------------+---------------+-----+--+--------��&amp#0;&amp#17;&amp#8;&amp#0;�&amp#1;&amp#19;&amp#3;&amp#1;&amp#17;&amp#0;&amp#2;&amp#17;&amp#1;&amp#3;&amp#17;&amp#1;��&amp#0;&amp#27;&amp#0;&amp#0;&amp#1;&amp#5;&amp#1;&amp#1;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#5;&amp#0;&amp#1;&amp#2;&amp#3;&amp#4;&amp#6;&amp#7;��&amp#0;D&amp#16;&amp#0;&amp#1;&amp#4;&amp#1;&amp#2;&amp#3;&amp#6;&amp#2;&amp#7;&amp#5;&amp#5;&amp#6;&amp#7;&amp#0;&amp#0;&amp#0;&amp#1;&amp#0;&amp#2;&amp#3;&amp#17;&amp#4;&amp#18;!&amp#5;1A&amp#6;&amp#19;"Qaq��&amp#20;2BRb��#3r��&amp#7;&amp#21;C��c�����$%DSs����&amp#0;&amp#27;&amp#1;&amp#0;&amp#2;&amp#3;&amp#1;&amp#1;&amp#1;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#1;&amp#2;&amp#3;&amp#4;&amp#5;&amp#6;&amp#7;��&amp#0;9&amp#17;&amp#0;&amp#2;&amp#1;&amp#2;&amp#4;&amp#4;&amp#3;&amp#6;&amp#6;&amp#1;&amp#2;&amp#7;&amp#0;&amp#0;&amp#0;&amp#0;&amp#0;&amp#1;&amp#2;&amp#3;&amp#17;&amp#4;&amp#18;!1&amp#5;&amp#19;AQ"aq&amp#20;�����#2B���R&amp#21;�&amp#6;$%br����&amp#0;&amp#12;&amp#3;&amp#1;&amp#0;&amp#2;&amp#17;&amp#3;&amp#17;&amp#0;?&amp#0;&amp#23;<Z���&amp#20;j/���g�B�t�&amp#24;�&amp#2;�fA�`�h�"��5Z�&amp#16;��l&amp#1;y1���"���9��&amp#23;�&amp#31;UK�JĊN�X�j��&amp#11;&amp#17;�T&amp#28;�wc&amp#5;&amp#20;�&amp#25;��V&&amp#22;/��r&amp#11;&amp#26;y&�;&amp#11;ZW&amp#21;��.��&amp#17;�FJ�dL��&amp#24;c$>f&amp#2;9��=�䚡R{".Iu+g&amp#29;�ՠ�&amp#26;v�V�}7S�J�^�U#�/�3d&amp#26;������&amp#28;/�`ӳV,M=�wW�$���a�&amp#25;'D8����9J�Q�&amp#25;&amp#4;E�uT�4j��,�ihTHc�	 *|AZ!�jhL�b�,��:5m�r-f�ڲ$�P�Xdɤ&amp#21;şe8L2���V�r�\�F9�Z3&amp#16;�	'Ql,c�EMI&amp#22;E&amp#3;�&amp#30;���%sDK�)Sq����2FJ;� ɷS�#N�HQ&amp#3;&amp#12;�&amp#22;�Q&amp#25;c&amp#29;��C&amp#19;�M&amp#1;Y�J���w�3&amp#22;#+��,mַ�C�'୥Eԕ�T�\����ɑ��&amp#16;�ɍ%���i&amp#27;;��?&amp#14;�:&amp#16;���)��7��&amp#0;��&amp#29;�I�#��&amp#14;[y�@�k~��⣵�5ԗ&amp#30;����&amp#0;&amp#16;�&amp#28;rlWꎹ5��Ku�F�E��o{���Nj̔d��V������"�k�C�����Mr<���d�&amp#28;&amp#30;��MI&amp#26;&amp#8;	)&amp#22;\D�r-�K"dJ&amp#12;���l����Ѷ&amp#25;�9���*��H~� @Χa	���E��)&amp#17;d	R��rd-5��ic&amp#22;&amp#22;\��h(�J��ʵӨBQ	E.�J�&amp#11;&amp#17;�tf&amp#21;��ڦl�D�&amp#22;I&amp#22;"��V�P��l&amp#12;ӊN b/��$"G&��(��6h�j�	"m�&amp#21;�W(&amp#1;&amp#3;��A��,�g&amp#27;�9�C�w�e&amp#17;Ue��������&amp#27;�f:�����g�s|&�&amp#1;�&amp#0;~��W�R�˱x|�ݱ��`P<�A����9$IA�sE,F��&amp#29;��W��#�t&amp#28;�&amp#15;����Zܢ)�Ѥl�&amp#29;Ny���<ɳ�)�&amp#15;p\����y=ی���&amp#17;wM"���sl�ҔT��&amp#22;ӹ��w&amp#30;˝%cnc9�t����m\��RT�&amp#4;I(q$�e�-Y�S&�&q%��&amp#22;-���FA&amp#25;�➪j�&amp#23;��&amp#11;ꛁ&amp#22;&amp#18;f`U؁/��X&amp#14;p&amp#21;ѫ&amp#18;&amp#17;f�e�Ϝ&amp#11;Ѭ6���&amp#8;]&amp#20;�+	�c�e|j&amp#16;h���Vg#`�8�BLh�3uT�&amp#26;CT,H˒�Qq&amp#0;^L��@L&amp#29;<�i�A&amp#3;2�)]&amp#26;`	�0��P�&@琢��r�s	QtŘ�ɔT&amp#8;�&amp#3;�g��&amp#26;�&amp#7;��/��)Y&amp#25;�&amp#27;����,N&amp#5;���W#�&amp#11;;��k�&amp#24;��l1�ZƷ�Z&amp#2;��-QKa��&amp#7;�{&amp#26;��&amp#1;B&amp#6;�������-��q�tv(�սT�G&amp#18;�Q��7��0�$A��#{�<&��6#۪�&amp#25;��:yOR�b��e��4TTl;�0ھ(.hdv�HW,�?�����3&amp#2;�e&amp#11;�R0?&amp#8;��tC9�h�Q�&amp#11;0/*BҞ@�K&amp#19;1U(��V,�US��#-,�j8$.����d��r�V&amp#6;�� 1M,n�<�9�!V�a�H&amp#29;�P3(>%b"&amp#25;�;+&amp#4;n���&amp#29;�&amp#28;Qa����C&amp#4;f���Ѐ��V��&amp#29;�mX��R��H��&amp#22;�X�D�\���PH&amp#24;S��Z�I�U�Jrq:&amp#24;dy�s�Y�l6�i&amp#30;!�Л*s&amp#26;hX��@�b͋&amp#8;'�b�&amp#29;����|`�&amp#15;�cεR��3W:̲���&amp#7;����B�e�V���\`�a\!&amp#28;I�w,�=����l1�&amp#11;0&amp#19;�`�%`�sy��4+�^4�D�rf�&U4N��Σa���PW@ȋ�'��q,LO�e�K&amp#19;0ec��4�&amp#18;��k2eLn��q&amp#4;`z�b56U4�;�F�(������ �Wӈ\&amp#5;0ZR&amp#11;��I&amp#6;c&amp#31;tIR#r�|���l��$�$�&amp#26;Ǎ�.��j&amp#26;5:@H|w�Ñ��'Q�VF�tc*y�P�>;&amp#30;�`s;&amp#15; M�\�b�9.�dJ�&amp#28;#�I$މ|�dm&amp#29;&amp#26;&amp#6;�^�ԡ���=���&amp#28;&amp#14;���Ӟ�@y�J�V*�e�;��6V���A&amp#18;:��Ӫ�ߙT�+��4�&amp#27;&amp#27;+-�=�r$mj$H�5�����^Ҷ�t䝝�ۆ8:&L��&amp#8;�7&��&amp#8; _^�Rݝ�r�X!��&amp#14;C�c�&amp#17;��TM�o��;)BnM�&amp#21;��&amp#17;R]I��W#32r*h�a\9y)�gZ`o���9"@�&amp#28;B�L&amp#14;S�CV���x����-��&amp#30;[U4Z�-	X��D�&amp#25;&5&amp#22;���&amp#5;�q-L&amp#19;�d�D�M&amp#28;�β�M&amp#22;"�U6&amp#6;iV�&amp#17;.�l�P&amp#19;d$r�4Ř�$��X�&amp#15;�6��&amp#25;�r��&amp#11;��jE�sn.�N¸N&amp#30;&amp#28;<��\+��&amp#7;:E��&amp#25;;K��魿&amp#25;k�&amp#27;�s&amp#24;&amp#14;�&amp#15;�#^�-h�W�n�N�a`N؜C7�n��j&amp#27;��I��ϊf�&amp#24;>��MH���p�&amp#2;< &amp#18;y4�t7�qZ���#&amp#31;&amp#0;n�s7&amp#12;����Xm�1��&amp#4;&amp#18;�&amp#28;��O1&amp#22;�x����B&amp#6;�v:9�ھ*-�#�E<&amp#31;&amp#4;�����k&amp#31;�ۿ־�K�^&w�{&amp#26;��+���򧢬Em�0��)�gG��&amp#5;&amp#3;�����%p&amp#7;�&amp#1;I\&amp#14;K������'sU2Ԋ0#�j,�&amp#6;&amp#27;&amp#30;�&amp#19;=�&amp#18;���\�I��<�R�H�9�%%���j&amp#5;��SW'r�K)&amp#27;�c*�DM���(&amp#21;�S3U�$n`���&amp#11;�s$��&amp#24;��2=[�W4�6�lJ�A�&amp#30;�&amp#8;#&amp#11;&amp#16;0�(M&amp#17;f��13&amp#11;5iw�x�I�&amp#29;G�S���*u&amp#28;%s���t.|ov����"Å�>v>&amp#11;Hdv7B����=���&amp#30;��I���&amp#17;|Nlr��#����u�L�g$8L��͠�0�&amp#11;\灹&amp#28;�R��/&amp#17;��c�m���&amp#0;��V�p_&amp#15;�G��#P�&amp#11;��&amp#26;;�u(E��BSQՇK�Q6z�3�jQ���r��&amp#15;�}����&amp#1;�i&amp#16;l�&amp#26;j(&amp#26;:&amp#14;&amp#29;��t&amp#18;:LL���;&amp#26;�JC��''d&amp#5;�S�O�KRH��R��%$k��'M�RA�7dr��&amp#30;�&amp#22;p�Z�6e�gӔyly��y�sUʛ&��fgYY�I��$d&amp#25;�U>��g4�*��1fF��Vƃ&amp#19;�k2��I��;�L��Y&amp#25;*J�&amp#22;`6\�U���&amp#24;er�)�cW�E�c�t����H�&amp#20;�&amp#25;&amp#25;;�1�B��n� )(��&amp#19;�rS���]�V&amp#28;Z�F�+�X&amp#21;�CM&amp#22;�wX�i`>"�H��%��&amp#0;��&amp#12;&amp#7;҅�ʶ2K�&amp#4;�=���}&amp#30;f�3$�=~��:&amp#12;����&amp#27;4w�F���M&amp#30;V&amp#6;�4��P�&amp#12;�4=é������ل��9&amp#25;�&amp#18;�"����Y��&amp#31;>aV*&amp#5;n`܉IV*&amp#4;&amp#28;̍ԏg&amp#5;P#�9	{9j��`�(:&amp#12;�t&amp#18;nO�\�̌�YJ�����..�lp�]P&amp#28;�6U�&amp#14;�:��LR��&amp#29;&amp#2;�&amp#17;le/gD��&amp#24;��&amp#21;΂3sKO&amp#19;w��!&amp#15;�Q&c�^̉s�R�wG�!��K&amp#28;�e���"BO��4�JK&amp#12;��HLT�&amp#2;�&amp#8;�ST&amp#4;���T�&amp#17;s&amp#12;���.P��N:9A�%&amp#12;e�&amp#14;�&amp#14;`[&amp#27;$uU:&amp#4;�Scs&amp#0;U�&amp#4;�R��@&amp#18;�v&amp#28;�X�.&amp#19;�qsF��&amp#18;�&amp#30;`[E��p�(�#��y�&sS<���\�tn��qF5���"�J3D&amp#26;1�����ߕ�S̈�gN$4�&amp#7;�D^�`��-&amp#28;��ᔔ��͜�l�Է���%t�(�� `RT�&amp#23;2&amp#7;&amp#18;Բ"9��&amp#20;�&��Y&amp#16;�b���hj�4&amp#7;�.Z&amp#14;c"��D,��_5+ ��1&amp#2;dnHc&amp#4;����&amp#5;�Ґ��&amp#1;qh@�.� .7r&amp#19;&amp#11;�B&amp#16;&amp#23;&amp#31;�	���B&amp#2;��!&amp#1;q�!&amp#1;r&&amp#16;�\c&amp#8;@\n� .7r&amp#18;&amp#29;��&amp#4;��&amp#16;����&amp#27;�&amp#29;1&amp#20;4ǩ�t�f�S�E_3f�b����z�_}&amp#20;0�-6�_Evk�06':&&amp#0;&amp#26;�<&amp#0;6�&amp#26;&amp#23;�h&amp#11;%yIb']盻v^Gz�#iEX&amp#3;;&amp#1;4B�E�&amp#17;�pA&amp#22;�&amp#22;:�&amp#31;$EG�!+�1cbV�qq�)8��&amp#21;�ؑ��E���&amp#14;7zçw�D7�5&amp#16;?&amp#21;Y��&amp#31;-��;&amp#31;&amp#26;?�SH��g���a��eS�&amp#29;��V��)�&amp#23;v�&amp#22;�&amp#0;�&amp#16;!&amp#6;$2A�&amp#1;��&amp#23;&amp#31;J&amp#0;m(&amp#1;i@�1�&amp#4;4��T�&amp#30;�&amp#1;�&amp#0;*@&amp#15;�;��P!���-(&amp#1;�0&amp#24;�&amp#12;�	\&amp#8;���Ġ�\"iF����&amp#0;�e=�3���_&amp#25;F��z�.���Q�*�<^&amp#31;��&amp#26;�$��dnk&amp#29;� �&amp#23;��/9��u�'6��޿�����Ag�Wn�E�]��&amp#27;.(����>(@�&amp#3;�6�� �'�5�kԓ���]���yN&amp#21;�|	پ��N�ױ���M}�K[BP&amp#3;�Փ7��&amp#31;]�"�ag�&amp#31;O؋�.N�m��FsS���܈2&amp#25;q���I!6f1W]��Z�[$�#��S�~�!��٠��#�b���#S��;&&amp#28;&amp#19;�&amp#12;�ws$��%&amp#29;&amp#14;���&amp#1; ��[8&amp#24;�F\����+У&amp#21;�y�f��Wo���#����t��(��&amp#26;^����^	{��J�gтֻ�&amp#14;&amp#16;&amp#4;�&amp#0;�$&amp#2;@&amp#15;H&amp#1;�&amp#2;@&amp#17;(&amp#24;Ԁ&amp#21;$&amp#3;��&amp#15;�&amp#3;&amp#22;�&amp#8;jL&amp#7;�&amp#0;�&amp#18;&amp#0;H&amp#1; &amp#8;�&amp#1;&amp#18;�&amp#8;p�&amp#11;$�[�e&amp#16;��ɰ��:�8�}*&amp#11;��T0���K�>�&amp#31;���&amp#26;1��п���q�&amp#0;f�U��&amp#24;�)^����՝zX&amp#26;0���-~/o�&��N�uO/�lҷD&amp#17;6�E��\�%�������&amp#26;k-KB;�N�}��&amp#14;�&amp#19;w���&amp#0;"�&amp#8;k�z3�~k&amp#31;2&amp#14;��E&amp#11;&amp#21;K%�&amp#21;���&amp#8;C�ȃ&amp#24;̀$�ܸ�eǩ%UV�fi֕F�.�z&amp#24;r�;?j4�d�9�u&amp#22;1�E���&amp#29;�"��&amp#29;Iŧ&amp#29;�'Y�E?�׭�?C���&amp#6;Lsdj��&amp#12;��{&amp#31;"��|Dj�4}��&s�&amp#15;7��wZ�&amp#12;�<G�&&amp#8;!��\y$H�xW	{a��i�#[�	&amp#2;�Z�N��w&amp#6;�&amp#0;&amp#2;���E�B�j�NP��>�W�mm��?�1%��&amp#16;&amp#6;>6�Fq�&amp#5;=���uK&amp#28;&amp#28;/���&amp#21;��'�mI��]=��|�6�ǜrM}&amp#27;(8�����FSN���]Jr���u�Q�޺�&amp#21;��x�ކ3�'l�w&amp#31;-Ca�&amp#31;u����I���&amp#28;j�>3֖�&amp#0;?��s��RB�26��<����r!zJ5�֎h;��Ӕ&amp#29;��ڮ H C�&amp#6;= &amp#4;�&amp#12;�&amp#26;�&amp#3; &amp#7;Q&amp#24;� &amp#7;�&amp#0;�&amp#1;�&amp#0;*@&amp#11;J&amp#0;j@�B&amp#0;�`D��=��&amp#6;Q�Z�&amp#31;w��kY���y�!�츜W&amp#29;�\��z��GG&amp#5;���~˻{#nFx��;����&amp#15;&amp#31;�&amp#0;/�+����?&amp#31;���G9Yl�=&amp#20;(>c������.ˡ�&amp#11;�Y3�&amp#17;+�և1�h��&amp#14;D����}\E�����*˗C����$&amp#21;��&amp#0;&amp#1;Cjh�&amp#3;�&amp#21;NM�]ۻ*;&amp#16;�}O���͒-q�U�C�-&amp#0;Q#&amp#6;�lv �&amp#8;�&amp#29;Tr�t&amp#23;9�#�<yN��&amp#19;��&amp#15;&amp#19;?�y|�O&amp#27;R:If&�4eod�#����x���&amp#0;�&amp#17;�&amp#0;&amp#22;K�&amp#23;���E�w��g�z�U&amp#21;1�'�VU�#*��}y&amp#31;M�\�w,k��$�&amp#3;I��^�c�&amp#0;��)�n&amp#12;jR��]��ĉ��M��&amp#26;M&amp#31;v��%d�&amp#18;d�V����{�&amp#7;��&amp#25;1�&amp#24;�7&amp#31;&amp#12;�&amp#26;��>q�տ5��b�A��_&amp#19;Z��&amp#20;��zIz>��&amp#15;�x?v;��f�ͽ`4�{&amp#29;�����k�p�)&amp#28;G�zK��pqX>Z�W�z��&amp#0;C&amp#2;�	 b@	&amp#0;D�&amp#3;&amp#20;&amp#8;d&amp#12;�(��&amp#0;:&amp#0;p&amp#16;1R&amp#0;zLB@	&amp#0;"� B&amp#0;�i;� <�M��&amp#4;t|`i�������&amp#14;b�|���-x&amp#28;MwV�w���>G�ᴕ5&amp#23;%�"��&amp#0;e����6l�&amp#3;I�kac95�#r=�_���VYi.�Q�|�$c֫���h;,�c�����&amp#5;X��>Ou��ԜO��_*R��e���`�<��&amp#16;rb&amp#19;��&amp#4;B&amp#16;I�T�&amp#28;&&ɴ���F@��ʜ�7&amp#31;Xs�T�gb[�	� - &amp#30;�a�|�Edfר+��nsrJ`�û�K,-q�2&amp#11;/�~&amp#23;7�-�kK���&amp#0;G�:K."�yo&amp#27;)y����<��&amp#29;M6�&amp#3;���&amp#11;i�/}���E&amp#24;���ש�T&amp#29;�&amp#15;��oq&amp#0;V�0�&amp#3;&amp#24;��bP"$�&amp#6;�&amp#1;hP&amp#24;�&amp#24;�&amp#3;��{@	&amp#0;:&amp#0;H&amp#1;�b"P&amp#6;�&amp#11;&amp#22;��Zykk��|G�X��N^&amp#26;������YI^i&amp#4;`�&amp#18;M&amp#12;��	s���s�&amp#31;Z�}���{5ݥ�=��*t'&amp#30;����eݙ��N@��|���Z}ί��&amp#18;�V]8��5S[A$&amp#18;�AAÓN���N�o�\�v0ľ&amp#3;M&amp#31;�Gç�B�=�-�&amp#14;6&amp#2;��a�&amp#4;&amp#4;A���.�>�~և�&amp#12;_�`b��`uX> �D&amp#18;	 -��^��ݟB�^�&amp#6;V�=(��W#�ϗ/~�&amp#18;cH��vzV�̍�sԒ0cd�&amp#15;��&amp#23;�޳��&amp#18;[&amp#12;&amp#17;�	&amp#11;c2}�;�������Zp����4�&amp#31;�r�M8�V�36SAa&amp#3;�'�����?&amp#11;�مzn&amp#3;��7I��W����h�&amp#26;�l��&amp#0;����&amp#0;�c��&amp#15;>+@&amp#12;J&amp#0;�(&amp#1;�@h&amp#2;�&amp#1;��&amp#1;�Hc�&amp#4;��&amp#2;�&amp#0;��&amp#2;���(&amp#16;O�ͼ���&amp#15;�_�q��������4au��9�W&amp#19;T���&amp#12;r=��&amp#24;&amp#28;��&amp#26;)��&amp#19;����b�&amp#21;8����&amp#0;m�؎"Pi�l���!&amp#3;Y&amp#27;&amp#3;Y�&amp#26;&amp#7;]^&amp#19;���z��m���R��I�[�,�:&amp#28;uV�Z���^?&amp#11;��U4(�cHLd}�9�*&amp#3;�&amp#8;h9&amp#27;�}��܈'���[���&amp#26;��&amp#2;��&amp#7;5�s&amp#12;s��s�&amp#15;"Fܯ���N�&amp#17;V�[�mw]ZE&amp#21;*��&amp#23;�&amp#0;v&amp#23;����,�;�����_�Ψ�O[�>#�t��&amp#14;�E���[j������ܣ&amp#15;Y�$�;ri��+�=ͤ&amp#6;ϯp�� &amp#20;��2�&amp#26;q���U�&amp#7;G�,�h��:���L��;&amp#0;v�6F�4&amp#0;&amp#6;�&amp#2;���&amp#23;UF&amp#25;&amp#22;춣��2x���&amp#1;{��&amp#3;Aq.&amp#28;�l&amp#8;&amp#7;b��,&amp#17;�)R�S�&amp#20;�k'�&amp#20;R�R���En��~�&amp#14;'�^���&amp#23;���*&amp#14; �謞&amp#26;�����q����&amp#25;�Q4�k1�t��!�G`�����N4h�RE��&amp#29;	�FæZ�)�ð�&amp#1;��.&amp#21;i)I��"�k�&amp#20;f&amp#29;1�Ͻ#>M�«&amp#18;0g���`��&amp#7;�8��&amp#21;ԝ��aѩ˫&amp#25;�i���/(9����&0�O��ql������B��*�Q�2����hgU)[�5�I"&amp#15;ii-<�->���&amp#28;$�&amp#21;%���4��ڐ�%&amp#0;D�&amp#0;Ġ&amp#6;��ԠH�@	&amp#0;5�&amp#3;� &amp#7;�&amp#0;�&amp#3;Z&amp#4;1(&amp#1;�@&amp#25;�������$=Ѿ0�&amp#2;\���V���&amp#0;�.&amp#5;c��Ua&amp#24;�k����]A�W:�~��&amp#6;<n{;�&amp#5;&amp#19;+�kX�@is5&amp#16;��&amp#26;&amp#22;&amp#5;ӅjX�9f�U�����CT��N���Ж&amp#22;Lm��&amp#19;��0�c��&amp#0;&amp#0;���&amp#15;6&amp#29;L5�^F�/;ư�-U��|��K��R�ad8&amp#14;b��i�&amp#6;&amp#30;c�Fz&amp#31;�y�&amp#5;�&amp#22;*���D�'V�&amp#28;�|�&amp#24;��~zk�i�ZϹ9����&amp#12;��#l�mMy&amp#0;&amp#30;n&amp#22;@$y&amp#18;?�ׂ�&amp#25;�J������g��G®�W?��yl�w��sG�b^���&amp#7;�[��^9&amp#17;�nT�&&amp#31;�a���(�*OU�Ӻ�u��:&amp#19;�R�F�%�ܜ�&amp#20;�|Q�&amp#12;�&amp#14;~�t�w-�ؓ`&amp#14;�&amp#1;�B�&amp#23;��r���7��K�۶��&amp#30;R��u�q�"`���&amp#1;O|w��u���1<�M�WQ���]/&amp#22;��5�9��G�1���i lv�M]^�����/&amp#12;�ׯ�ȖW���K���sۚ�E$��,р���4��y��Y7�%G�&amp#12;��&amp#19;�m�fʐ�&amp#17;�H� ��@&amp#5;sm�Ƣ��9�{7<�'!ù�l� ���&amp#27;&amp#3;�}���a(%~��&amp#6;c��b�`"�k&amp#5;&amp#3;�ExF�P&amp#3;s�E��Ƽ#Y%5���Y�����lc�@ȿj�`.;&amp#15;N�4�xx��i�5�-Mo�&amp#19;�D#K�&amp#28;��o�+�5����3�mr��3��&amp#0;P�8�2�	�&amp#11;&amp#3;D�Q�;�kH � �Z��&amp#29;�z�2��Ӫ_#��ǩkO�F*W���l���:\+ՠ��׻�&amp#21;9�87�O�<�!~#0�锑%&amp#0;1(&amp#2;$�&amp#4;�&amp#23;&amp#7;��$&amp#30;�&amp#30;�&amp#24;�0&amp#24;�&amp#6;�&amp#8;}H&amp#1;j@i�Ġ�;&amp#11;^�&amp#3;K���&amp#20;&amp#26;�/&amp#17;:H�N؀���֗&amp#31;�Vj���ſ�F�&amp#12;c�9muC��o,o���5&amp#29;r�&amp#25;h�����{&amp#21;W��9I%�w�6Ч&amp#7;&�W�k�f�s��&amp#17;ɑ;�&amp#27;md-�!��Yѩ��ݷ�A&amp#0;������1��z��%wm��F	&amp#27;uF��j9:��ι&amp#17;���u/N��&amp#4;4�!�F�Mn�K]�}&amp#8;h?&amp#20;K��t&amp#12;6^G�&amp#17;ܭ�c�Z"�Ȁ#+�C&amp#24;&amp#31;��!��ަ�A�&amp#0;AO&amp#11;&amp#12;�=&amp#11;�+� ����Ԯ�.dfpoԡ�NɈ&amp#27;$�q%�&amp#3;ˣG�RB2q>&amp#31;�+)�4�'&amp#26;j���~��{5&amp#27;&amp#8;9/&amp#18;;�&amp#15;~����@|J��jIڛ����4�&amp#7;&amp#12;f�Ō`���i&amp#23;m"�������ԏ�w�&amp#21;&amp#2;�<�&amp#0;j�G�r���8�I�&amp#4;p峫�?�G!�&amp#1;&amp#15;DR�G&amp#22;�&amp#24;�<�C�@��m��򾧟�צ�_����U��z.���Ũ<�ՙ�2f�����Y&amp#2;�f�@����n&amp#19;�(ѥEr�h�r���r��ր"J&amp#0;d�$&amp#0;��HpP&amp#4;��&amp#1;� c�b&amp#18;&amp#0;d&amp#0;�&amp#3;&amp#18;�&amp#12;P&amp#7;I٬&amp#17;��4N.h/ac�K^�&amp#26;&amp#1;&amp#5;��&amp#27;/+ǫʎ"��O����E8;�[�~��F^D�m&amp#30;��cH#��kC��4��2�&amp#21;��&amp#21;&amp#24;�'�l��]Cq�26���1�&amp#1;�c&amp#0;kZ&amp#7;@&amp#2;�JNO4��'klf���@^�援���0��&�&amp#24;�-ɗ{idd|	��&amp#31;���_;�=���d�&amp#2;ئS&amp#3;H�&amp#8;&amp#11;&amp#20;����I�zlY&amp#8;6&amp#7;��s�zW%ԥJ4Ց�%&amp#29;�r�{��p��q^n�&amp#29;>)�W+~S��~��&amp#16;&amp#1;��Dn&amp#15;� �L9T�D����Bm����D���O!&amp#17;&amp#14;'�B����&amp#17;W&amp#20;�|X�t�Y&amp#12;�&amp#6;E1�68]&amp#25;���7�`?�;��f��RqvYV����A��	p�l&amp#7;�??o��W6k[�@�&amp#30;&amp#7;7��?/�&amp#5;Rvi��&amp#12;yA���	t�&amp#14;�|&amp#1;��&amp#25;�]w[��&amp#21;��Jx�qq~&amp#6;�8�&amp#26;Wr����r�]+�p&amp#6;F0F�&amp#1;���&amp#11;Ch����6T+BP�J0_���+��Q��)y!&amp#11;[F�&amp#0;�&amp#1;�&amp#0;5�	Z�! C�&amp#5;h&amp#1;�0&amp#28;&amp#20;&amp#0;� &amp#21;�&amp#2;�&amp#0;�&amp#0;v<&amp#2;Vc���&amp#28;-��xs�u8�4&amp#30;{7ך��vr��q���.�S��������b�o�<��]��~&amp#4;F���_��j��&amp#8;v�&amp#16;�&amp#0;����v����&amp#31;���W_��?�ho�bᩚ&o߅���%C�vhv&amp#3;q&amp#22;&amp#1;+d&amp#27;[_&amp#25;&amp#14;&amp#26;\�{&amp#17;�w棹5�\�xv��&�#b��Ri]�MD�g��F�v�u��&amp#11;}&amp#28;&amp#20;��=�#&amp#8;��ŗ��B�B)+"�s�{����=&amp#20;�D&amp#27;�8�4 &amp#8;�^�w&amp#30;�j$%4�w#�Nq�&amp#7;Qzh�9)��.��+����C������T�B&amp#27;�f6C�d&amp#2;�>���������Dn�&amp#24;�&amp#0;�&amp#7;&amp#28;���4wd���\���I��ݍd&amp#17;� ��L�n�6&amp#1;�>7{�&amp#12;+s��=e���	&�\�&amp#28;~'j��^�&amp#30;M&amp#4;&amp#18;O�&amp#11;�����ERħ�1&amp#15;i�]��&amp#0;&amp#12;�&amp#3;&amp#0;t�e:F��ޛ&amp#1;�Ē&amp#1;d��WC���4ۿd���Y�&amp#6;eq��&amp#30;��"*s�m||f7�C~��&amp#15;;&amp#27;lz��&amp#24;:KO�&amp#11;����R&amp#17;����G�pG3+��W�+&amp#0;u�[��DK��&amp#17;�ѡ��o��5��&amp#25;E(��:ⵙ&amp#6;(&amp#2;6��1	&amp#0;:��@&amp#14;`+@	&amp#0;+@&amp#15;h&amp#1;Z&amp#0;H&amp#1;Z&amp#0;���D��4���ɣ�u�2OU�x�2b%��p&amp#14;�Q�;9�&amp#24;��5���*�]��&amp#6;��&amp#22;��%�j{�&amp#15;VnEyXQ�F;&amp#18;�J[��Y|M���&amp#26;Hl�q&amp#15;���(�j�K��Sj6�A���W�&amp#3;�g&amp#1;�x�4ꎘ��y&amp#2;��&amp#20;M&amp#29;��}\$l�&amp#29;<�脡����CnO&amp#8;����SO&amp#5;)1����c�����&amp#14;�V��I�[&amp#6;���"f2���u�]�&amp#29;�9�%Ś�;&���K3��!�6�&amp#14;-ho!� &amp#11;?&amp#21;j����g�[�&amp#14;���N\Zѥ�H&amp#23;����e<M�%���3��g�<�&amp#15;�͇�&amp#24;l�q�$5�{	&amp#5;����&amp#11;/&amp#16;U&amp#29;(ԋӯ����I������Ւއ�p��hL�í�$uE�!��&amp#26;|q�c�O0�l&amp#14;�A�C&amp#6;@k@/��&amp#3;�Hu�?��[�+5H��I.C~g�p��&amp#28;2�"[&���g6&amp#18;&amp#29;tF�&amp#23;&amp#6;��&amp#29;W�J�W���@�&d�@[!�%��"��s�&&amp#6;�'���#��wB1N�B�_���G��c&amp#31;&amp#16;&amp#6;)a-1�;�50���W�y&amp#16;�R�oFD�%�v��1��\Ǵb&amp#7;=�&amp#25;�p��$6&amp#26;&amp#28;�d&amp#14;���(R�i-m��&amp#30;�JWH�D�2)��&amp#0;+@�j#&amp#21;�&amp#7;@	&amp#0;$�H&amp#1; &amp#5;h&amp#1;�! f<�AkǕ.&amp#15;&amp#24;������&amp#0;s���h��R�\&amp#29;D�����&amp#19;S�k�dd;P�&��zXh&amp#3;̓�	\O@�&amp#31;&amp#3;h�N{��#}>@u���&amp#12;���p&amp#31;&amp#27;Zc&amp#2;�ϫ^E�&amp#5;:p��{�T�����z�&amp#28;@�&amp#0;�'�ZV���̮	��l@�&amp#26;I�j��OW�&amp#29;#���q� �cr&amp#8;�#��[&amp#17;�p&amp#22;A{�F�t=���SM%r�]�Wãp�Ǎ�&amp#8;�X�&amp#6;���'בS�&amp#31;�iO�2�^V���>�i3��&amp#29;����9�i�_�]&amp#7;�&amp#5;t�&amp#0;�d4�ddQ�(�����_�����&amp#0;&amp#23;�z�&amp#14;O{&amp#22;��-�J��>�^E�Z����Z��o�؏�&amp#20;�&�ڙ�=k��	j3���]�Ňv�(I&amp#31;�#��+����&amp#15;�����K�_{��&amp#30;3&amp#27;�&amp#4;�&amp#0;�itn&amp#4;&amp#2;׀h�&amp#3;�&amp#6;�/O��ݎZf���&amp#16;�&amp#11;�w= �2ꭤ�^��r���g��O��G俼y<�$�7`_+��d<*�A&amp#6;��"N�&amp#22;i`ӏ&amp#23;-w݂&amp#3;�[&amp#3;nq�s��&amp#21;T�A݅�J+�s�%&amp#3;"J&amp#0;d&amp#0;�&amp#3;��
+GET DONE
+]]></system-out>
+  </testcase>
+  <testcase name="deleteUserOK" classname="HttpServerTest" time="0.099">
+    <system-out><![CDATA[Received: POST /api/users?name=Carol&age=40 HTTP/1.1
+Path: /api/users
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+{"id":1,"name":"Carol","age":40}
+POST DONE
+Received: DELETE /api/users?id=1 HTTP/1.1
+Path: /api/users
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+]]></system-out>
+  </testcase>
+  <testcase name="serverIndexConnectionOK" classname="HttpServerTest" time="0.002">
+    <system-out><![CDATA[Received: GET / HTTP/1.1
+Path: /
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+]]></system-out>
+  </testcase>
+  <testcase name="deleteUserNotFound" classname="HttpServerTest" time="0.003">
+    <system-out><![CDATA[Received: DELETE /api/users?id=888888 HTTP/1.1
+Path: /api/users
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 404
+]]></system-out>
+  </testcase>
+  <testcase name="fileNotFound" classname="HttpServerTest" time="0.003">
+    <system-out><![CDATA[Received: GET /eci.com HTTP/1.1
+Path: /eci.com
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 404
+]]></system-out>
+  </testcase>
+  <testcase name="getUserOK" classname="HttpServerTest" time="0.006">
+    <system-out><![CDATA[Received: POST /api/users?name=Bob&age=34 HTTP/1.1
+Path: /api/users
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+{"id":2,"name":"Bob","age":34}
+POST DONE
+Received: GET /api/users?id=2 HTTP/1.1
+Path: /api/users
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+{"id":2,"name":"Bob","age":34}
+GET DONE
+]]></system-out>
+  </testcase>
+  <testcase name="servirIndexHTMLOK" classname="HttpServerTest" time="0.003">
+    <system-out><![CDATA[Received: GET /index.html HTTP/1.1
+Path: /index.html
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+<!DOCTYPE html><html><head>    <title>Form Example</title>    <meta charset="UTF-8">    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <link rel="stylesheet" href="styles.css"></head><body>        <h1>CREATE USER</h1>    <form action="/hellopost">        <label for="postname">Name:</label><br>        <input type="text" id="postname" name="name" value=""><br><br>        <label for="postname">Age:</label><br>        <input type="text" id="postage" name="age" value=""><br><br>        <input type="button" value="Submit" onclick="loadPostMsg(postname,postage)">    </form>    <div id="postrespmsg"></div>    <h1>GET USER</h1>    <form action="/hello">        <label for="userId">User Id:</label><br>        <input type="text" id="userId" name="userId" value=""><br><br>        <input type="button" value="Submit" onclick="loadGetMsg(userId)">    </form>    <div id="getrespmsg"></div>        <h1>DELETE USER</h1>    <form action="/hellodelete">        <label for="deleteId">User Id:</label><br>        <input type="text" id="deleteId" name="deleteId" value=""><br><br>        <input type="button" value="Submit" onclick="loadDeleteMsg(deleteId)">    </form>    <div id="deleterespmsg"></div>    <script src="app.js"></script></body></html>
+GET DONE
+]]></system-out>
+  </testcase>
+  <testcase name="createUserOK" classname="HttpServerTest" time="0.004">
+    <system-out><![CDATA[Received: POST /api/users?name=Alice&age=28 HTTP/1.1
+Path: /api/users
+Received: User-Agent: Mozilla/5.0
+Received: Host: localhost:35000
+Received: Accept: */*
+Received: Connection: keep-alive
+Received: 
+Listo para recibir ...
+GET Response Code :: 200
+{"id":3,"name":"Alice","age":28}
+POST DONE
+]]></system-out>
+  </testcase>
+</testsuite>
