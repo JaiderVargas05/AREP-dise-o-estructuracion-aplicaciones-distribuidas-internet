@@ -30,7 +30,7 @@ Before running the project, ensure you have installed:
 Clone and build the project:
 
 ```bash
-git clone [https://github.com/your-user/httpserver.git](https://github.com/JaiderVargas05/AREPT1-WebServer.git)
+git clone https://github.com/JaiderVargas05/AREPT1-WebServer.git
 ```
 **Clones the repository** from GitHub into your local machine.
 
@@ -87,7 +87,7 @@ http://localhost:35000/api/users?name=Jaider&age=18
 
 Response:
 ```json
-{"id":1,"name":"Jaider","age":18}
+{"id":"1","name":"Jaider","age":"18"}
 ```
 
 - **Get user (GET):**
@@ -98,7 +98,7 @@ http://localhost:35000/api/users?id=1
 
 Response:
 ```json
-{"id":1,"name":"Jaider","age":18}
+{"id":"1","name":"Jaider","age":"18"}
 ```
 
 - **Delete user (DELETE):**
